@@ -2,7 +2,7 @@ window.PORTFOLIO_STATE = {
   "version": "Portfolio Dashboard V1.1 Final Auto Refresh",
   "schemaVersion": 101,
   "asOf": "2027-01-01",
-  "previousTotalValueSgd": 111463.93,
+  "previousTotalValueSgd": 111799.51,
   "fireTargetSgd": 300000,
   "actualCashSgd": 300000,
   "srsCashSgd": 5237.0,
@@ -26,8 +26,8 @@ window.PORTFOLIO_STATE = {
       "amountSgd": 1000,
       "quantity": 2441.055525,
       "avgCost": 6.992567,
-      "currentPrice": 7.0491,
-      "currentValueSgd": 17207.24,
+      "currentPrice": 6.998,
+      "currentValueSgd": 17082.51,
       "countedInFire": true,
       "account": "SRS",
       "status": "Locked",
@@ -152,7 +152,7 @@ window.PORTFOLIO_STATE = {
     {
       "ticker": "AUTO PRICE REFRESH",
       "source": "Yahoo Finance via yfinance; TradingView/FSMOne kept as manual reference sources",
-      "detail": "Updated by GitHub Actions at 2027-01-01 06:56 SGT. Quotes are sanity-checked against the previous saved price; abnormal or unavailable quotes keep the previous price."
+      "detail": "Updated by GitHub Actions at 2027-01-01 12:37 SGT. Quotes are sanity-checked against the previous saved price; abnormal or unavailable quotes keep the previous price."
     }
   ],
   "notesByDate": {},
@@ -390,10 +390,10 @@ window.PORTFOLIO_STATE = {
       "currency": "USD",
       "quantity": 0.0405,
       "avgCost": 99288,
-      "price": 49544.78,
+      "price": 49120.37,
       "costSgd": 5244.0,
-      "valueSgd": 2616.76,
-      "pnlSgd": -2627.24,
+      "valueSgd": 2594.34,
+      "pnlSgd": -2649.66,
       "completion": 10,
       "notes": "Small non-correlated sleeve",
       "positionLog": "",
@@ -410,10 +410,10 @@ window.PORTFOLIO_STATE = {
       "currency": "USD",
       "quantity": 0.2568,
       "avgCost": 3652,
-      "price": 1605.88,
+      "price": 1587.96,
       "costSgd": 1223.03,
-      "valueSgd": 537.8,
-      "pnlSgd": -685.23,
+      "valueSgd": 531.8,
+      "pnlSgd": -691.23,
       "completion": 8,
       "notes": "Small crypto satellite",
       "positionLog": "",
@@ -423,7 +423,7 @@ window.PORTFOLIO_STATE = {
   ],
   "lpx": {
     "initialCashUsd": 9983,
-    "previousTotalValueUsd": 25008.8,
+    "previousTotalValueUsd": 25202.8,
     "holdings": [
       {
         "id": "lpx-GOOGL",
@@ -756,7 +756,6 @@ window.PORTFOLIO_STATE = {
     }
   ],
   "updates": [
-    "Price refresh completed at 2026-12-26 18:43 SGT with Yahoo primary and sanity validation.",
     "Price refresh completed at 2026-12-27 01:07 SGT with Yahoo primary and sanity validation.",
     "Price refresh completed at 2026-12-27 05:12 SGT with Yahoo primary and sanity validation.",
     "Price refresh completed at 2026-12-27 09:06 SGT with Yahoo primary and sanity validation.",
@@ -775,6 +774,7 @@ window.PORTFOLIO_STATE = {
     "Price refresh completed at 2026-12-31 08:44 SGT with Yahoo primary and sanity validation.",
     "Price refresh completed at 2026-12-31 16:46 SGT with Yahoo primary and sanity validation.",
     "Price refresh completed at 2027-01-01 01:36 SGT with Yahoo primary and sanity validation.",
-    "Price refresh completed at 2027-01-01 06:56 SGT with Yahoo primary and sanity validation."
+    "Price refresh completed at 2027-01-01 06:56 SGT with Yahoo primary and sanity validation.",
+    "Price refresh completed at 2027-01-01 12:37 SGT with Yahoo primary and sanity validation."
   ]
 };
