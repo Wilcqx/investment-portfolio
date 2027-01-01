@@ -1,8 +1,8 @@
 window.PORTFOLIO_STATE = {
   "version": "Portfolio Dashboard V1.1 Final Auto Refresh",
   "schemaVersion": 101,
-  "asOf": "2027-01-01",
-  "previousTotalValueSgd": 111646.36,
+  "asOf": "2027-01-02",
+  "previousTotalValueSgd": 111671.37,
   "fireTargetSgd": 300000,
   "actualCashSgd": 300000,
   "srsCashSgd": 5237.0,
@@ -152,7 +152,7 @@ window.PORTFOLIO_STATE = {
     {
       "ticker": "AUTO PRICE REFRESH",
       "source": "Yahoo Finance via yfinance; TradingView/FSMOne kept as manual reference sources",
-      "detail": "Updated by GitHub Actions at 2027-01-01 22:09 SGT. Quotes are sanity-checked against the previous saved price; abnormal or unavailable quotes keep the previous price."
+      "detail": "Updated by GitHub Actions at 2027-01-02 05:52 SGT. Quotes are sanity-checked against the previous saved price; abnormal or unavailable quotes keep the previous price."
     }
   ],
   "notesByDate": {},
@@ -390,10 +390,10 @@ window.PORTFOLIO_STATE = {
       "currency": "USD",
       "quantity": 0.0405,
       "avgCost": 99288,
-      "price": 49407.65,
+      "price": 47645.03,
       "costSgd": 5244.0,
-      "valueSgd": 2609.52,
-      "pnlSgd": -2634.48,
+      "valueSgd": 2516.42,
+      "pnlSgd": -2727.58,
       "completion": 10,
       "notes": "Small non-correlated sleeve",
       "positionLog": "",
@@ -410,10 +410,10 @@ window.PORTFOLIO_STATE = {
       "currency": "USD",
       "quantity": 0.2568,
       "avgCost": 3652,
-      "price": 1617.32,
+      "price": 1565.41,
       "costSgd": 1223.03,
-      "valueSgd": 541.63,
-      "pnlSgd": -681.4,
+      "valueSgd": 524.24,
+      "pnlSgd": -698.79,
       "completion": 8,
       "notes": "Small crypto satellite",
       "positionLog": "",
@@ -756,7 +756,6 @@ window.PORTFOLIO_STATE = {
     }
   ],
   "updates": [
-    "Price refresh completed at 2026-12-27 05:12 SGT with Yahoo primary and sanity validation.",
     "Price refresh completed at 2026-12-27 09:06 SGT with Yahoo primary and sanity validation.",
     "Price refresh completed at 2026-12-27 15:57 SGT with Yahoo primary and sanity validation.",
     "Price refresh completed at 2026-12-27 23:01 SGT with Yahoo primary and sanity validation.",
@@ -775,6 +774,7 @@ window.PORTFOLIO_STATE = {
     "Price refresh completed at 2027-01-01 01:36 SGT with Yahoo primary and sanity validation.",
     "Price refresh completed at 2027-01-01 06:56 SGT with Yahoo primary and sanity validation.",
     "Price refresh completed at 2027-01-01 12:37 SGT with Yahoo primary and sanity validation.",
-    "Price refresh completed at 2027-01-01 22:09 SGT with Yahoo primary and sanity validation."
+    "Price refresh completed at 2027-01-01 22:09 SGT with Yahoo primary and sanity validation.",
+    "Price refresh completed at 2027-01-02 05:52 SGT with Yahoo primary and sanity validation."
   ]
 };
